@@ -1,1 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PONNIE</title>
 
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0d1117;
+color:white;
+text-align:center;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+padding:30px 20px;
+}
+
+h1{
+font-size:58px;
+margin-bottom:5px;
+}
+
+h2{
+font-weight:normal;
+color:#ffb347;
+}
+
+.card{
+background:#161b22;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+border:1px solid #30363d;
+}
+
+.button{
+display:block;
+background:#ffb347;
+color:#000;
+padding:16px;
+margin:12px auto;
+width:90%;
+max-width:350px;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+border-radius:12px;
+transition:.2s;
+}
+
+.button:hover{
+transform:scale(1.03);
+}
+
+.contract{
+background:#000;
+padding:15px;
+border-radius:10px;
+word-break:break-all;
+font-size:15px;
+}
+
+.copyBtn{
+margin-top:15px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+background:#ffb347;
+border-radius:10px;
+cursor:pointer;
+}
+
+.footer{
+margin-top:50px;
+color:#888;
+font-size:14px;
+}
+</style>
+
+<script>
+function copyCA(){
+navigator.clipboard.writeText("0xD394a1B8a07a6696A7924bed7FFE4d699dEbE389");
+alert("Contract copied!");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🐶 PONNIE</h1>
+
+<h2>The Unofficial Dog of the PONS Family</h2>
+
+<div class="card">
+
+<h3>Buy PONNIE</h3>
+
+<a class="button" href="https://dexscreener.com/robinhood/0x1F5cB70c201c74E08E2346c98E45d54C1AC549c9" target="_blank">
+📈 View Chart
+</a>
+
+<a class="button" href="https://x.com/pdawg143?s=11" target="_blank">
+🐦 Follow on X
+</a>
+
+<a class="button" href="https://t.me/+Mfk0TLM158ozNDk5" target="_blank">
+💬 Join Telegram
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Contract Address</h3>
+
+<div class="contract">
+0xD394a1B8a07a6696A7924bed7FFE4d699dEbE389
+</div>
+
+<button class="copyBtn" onclick="copyCA()">
+Copy Contract
+</button>
+
+</div>
+
+<div class="footer">
+Made with ❤️ for the PONS Family
+</div>
+
+</div>
+
+</body>
+</html>
